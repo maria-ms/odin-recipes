@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Etch-a-sketch</title>
+  <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+  <h1>Etch-a-sketch</h1>
+  <div id="main-container">
+
+  <form id="help-container">
+    <p class="input-label">Enter the number of squares per side</p>
+      <div class="input-row">
+    <input type="number" id="number-input" min="1" max ="120" required>
+    <button type="submit">Enter</button>
+    <button type="button" class="reset-button" id="reset-button">Reset</button>
+    </div>
+  </form>
+
+    <div id="sketch-pad"></div>
+
+  </div>
+
+  <script src="scripts/script.js"></script>
+</body>
+</html>
