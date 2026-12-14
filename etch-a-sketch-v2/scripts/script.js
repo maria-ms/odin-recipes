@@ -18,42 +18,6 @@ function buildGrid(size) {
   sketchPad.replaceChildren();
   sketchPad.style.setProperty("--squares-per-side", size);
 
-/* function random_rgba() {
-    var o = Math.round, r = Math.random, s = 255;
-    return 'rgba(' + o(r()*s) + ',' + o(r()*s) + ',' + o(r()*s) + ',' + r().toFixed(1) + ')';
-} 
-
-
-  for (let i = 0; i < size * size; i++) {
-    const square = document.createElement("div");
-    square.classList.add("square");
-
-    square.addEventListener("mouseover", (event) => {
-      event.target.style.backgroundColor = random_rgba()
-    });
-
-    sketchPad.appendChild(square);
-  }*/
-
-/* 
-  for (let i = 0; i < size * size; i++) {
-    const square = document.createElement("div");
-    square.classList.add("square");
-
-    square.addEventListener("mouseover", (event) => {
-      event.target.style.backgroundColor = calcColor(0, size, i)
-    });
-
-    sketchPad.appendChild(square);
-  }
-
-  function calcColor(min, max, val) {
-    var minHue = 240, maxHue=0;
-    var curPercent = (val - min) / (max-min);
-    var colString = "hsl(" + ((curPercent * (maxHue-minHue) ) + minHue) + ",100%,50%)";
-    return colString;
-} */
-
   const max = Math.max(1, 2 * (size - 1));
 
 for (let i = 0; i < size * size; i++) {
